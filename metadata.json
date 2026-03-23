@@ -1,0 +1,8 @@
+{
+  "name": "Head-Tracked 3D Room",
+  "description": "A browser-based parallax 3D room illusion using MediaPipe FaceMesh for head tracking and Three.js.",
+  "requestFramePermissions": [
+    "camera",
+    "display-capture"
+  ]
+}
